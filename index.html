@@ -88,7 +88,7 @@
           <div class="typewriter-target"><button class="project-name" aria-expanded="false">retail-bot/</button></div>
           <div class="project-detail">
             <div><span class="label">Problem:</span> US pharmacies type hundreds of prescriptions a day by hand into Pioneer PMS. It's slow, error-prone, and burns out staff.</div>
-            <div><span class="label">Built:</span> <a href="https://tjmlabs.com/products/tjm-data-entry-bot/" target="_blank" rel="noopener">TJM Retail Bot</a> (formerly TJM Typer). It reads prescriptions and enters them in the pharmacy software with no one at the keyboard: over 30,000 a weekday on over 200 bots. I wrote the first version and about half of all commits since, and turned it into a versioned Python package with 4,000+ automated tests. Its state-machine design is now the base for TJM's bots on five other pharmacy systems.</div>
+            <div><span class="label">Built:</span> <a href="https://tjmlabs.com/products/tjm-data-entry-bot/" target="_blank" rel="noopener">TJM Retail Bot</a> (formerly TJM Typer). It reads prescriptions and enters them in the pharmacy software with no one at the keyboard: over 30,000 a weekday on over 200 bots. I wrote the first version and about half of all commits since, and turned it into a versioned Python package with 4,000+ automated tests. Its architecture (a state machine with automatic routing, one handler per step, and standard result objects) became the base for bots on seven other pharmacy systems, each built by a different engineer.</div>
             <div><span class="label">Results:</span> With the team, cut the median time per prescription by 20% in three months, and led a cleanup that cut monthly API bills by about 80%. New versions are tested and merged into client repos within a day.</div>
             <div class="tags">
               <span class="tag">Python</span>
@@ -208,7 +208,7 @@
           <span class="typewriter-target"><span class="git-hash">7b2e841</span>  <span class="git-date">Jul 2025</span>  <span class="git-msg">Software Engineer @ TJM Labs — AI pharmacy automations</span></span>
         </div>
         <div class="commit-detail" data-commit="3">
-          Joined as employee number 12. Built Python bots that automate prescription entry for several US pharmacies, releasing the first in September 2025. Designed the state-machine architecture and starter template that bots for five other pharmacy systems were later built on.
+          Joined as employee number 12. Built Python bots that automate prescription entry for several US pharmacies, releasing the first in September 2025. Designed the bot architecture and starter template that engineers on seven other pharmacy systems later built their own bots on.
         </div>
 
         <div class="git-log-entry" data-commit="4" role="button" tabindex="0" aria-expanded="false">
