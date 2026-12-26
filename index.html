@@ -6,10 +6,10 @@
   <title>Mazen Yasser — Engineering Manager</title>
 
   <!-- SEO -->
-  <meta name="description" content="Mazen Yasser, Engineering Manager at TJM Labs. Leading an AI pharmacy automation that runs in 100+ pharmacies. Open to part-time work and interesting projects." />
+  <meta name="description" content="Mazen Yasser, Engineering Manager at TJM Labs. Leading an AI pharmacy automation that processes over 30,000 prescriptions a weekday. Open to part-time work and interesting projects." />
   <meta name="author" content="Mazen Yasser" />
   <meta property="og:title" content="Mazen Yasser — Engineering Manager" />
-  <meta property="og:description" content="Engineering Manager at TJM Labs. Leading an AI pharmacy automation that runs in 100+ pharmacies. Open to part-time work and interesting projects." />
+  <meta property="og:description" content="Engineering Manager at TJM Labs. Leading an AI pharmacy automation that processes over 30,000 prescriptions a weekday. Open to part-time work and interesting projects." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mazenyasser.github.io/" />
   <meta property="og:image" content="https://mazenyasser.github.io/og-image.png" />
@@ -69,7 +69,7 @@
         <h2 class="sr-only">About</h2>
         <h1 class="about-name">Mazen Yasser</h1>
         <div class="about-title">Engineering Manager @ TJM Labs</div>
-        <div class="about-bio typewriter-target"><div class="bio-row"><span class="bio-key">now</span><span>I lead development of TJM Labs' <a href="https://tjmlabs.com/products/tjm-data-entry-bot/" target="_blank" rel="noopener">Retail Bot</a>, an AI <a href="https://tjmlabs.com/solutions/retail/" target="_blank" rel="noopener">pharmacy automation</a> that processes <span class="metric">300+ e-scripts a day</span> for <span class="metric">100+ pharmacies</span>. It started as TJM Typer, which I built for Pioneer PMS, and grew into a full product.</span></div><div class="bio-row"><span class="bio-key">team</span><span>I hire and lead engineers, for my own teams and for other teams at TJM. Fully remote, working with engineers and clients across time zones.</span></div><div class="bio-row"><span class="bio-key">before</span><span>Backend systems at Nex Ventures (Django, microservices, Kafka) and full-stack products at farapi.</span></div><div class="bio-motto">&gt; Shipping products that have real impact.</div></div>
+        <div class="about-bio typewriter-target"><div class="bio-row"><span class="bio-key">now</span><span>I lead development of TJM Labs' <a href="https://tjmlabs.com/products/tjm-data-entry-bot/" target="_blank" rel="noopener">Retail Bot</a>, an AI <a href="https://tjmlabs.com/solutions/retail/" target="_blank" rel="noopener">pharmacy automation</a> that processes <span class="metric">over 30,000 prescriptions</span> a weekday on <span class="metric">over 200 bots</span>. I wrote its first version and still write a large share of the code.</span></div><div class="bio-row"><span class="bio-key">team</span><span>I manage 10 people, including 2 leads, and hire engineers for my own teams and others at TJM. I joined as employee number 12 and went from software engineer to engineering manager in nine months, fully remote.</span></div><div class="bio-row"><span class="bio-key">before</span><span>Backend systems at NexVentures (Django, microservices, Kafka) and full-stack products at farapi (Django, Next.js).</span></div><div class="bio-motto">&gt; Shipping products that have real impact.</div></div>
       </div>
 
 
@@ -87,8 +87,9 @@
         <div class="project-entry">
           <div class="typewriter-target"><button class="project-name" aria-expanded="false">retail-bot/</button></div>
           <div class="project-detail">
-            <div><span class="label">Problem:</span> US pharmacies type hundreds of e-scripts a day by hand into Pioneer PMS. It's slow, error-prone, and burns out staff.</div>
-            <div><span class="label">Built:</span> <a href="https://tjmlabs.com/products/tjm-data-entry-bot/" target="_blank" rel="noopener">TJM Retail Bot</a> (formerly TJM Typer). E-scripts go in, filled prescriptions come out, with no one at the keyboard. 300+ scripts a day across 100+ pharmacies. I lead its development, and its foundation now powers TJM's bots on five other pharmacy systems.</div>
+            <div><span class="label">Problem:</span> US pharmacies type hundreds of prescriptions a day by hand into Pioneer PMS. It's slow, error-prone, and burns out staff.</div>
+            <div><span class="label">Built:</span> <a href="https://tjmlabs.com/products/tjm-data-entry-bot/" target="_blank" rel="noopener">TJM Retail Bot</a> (formerly TJM Typer). It reads prescriptions and enters them in the pharmacy software with no one at the keyboard: over 30,000 a weekday on over 200 bots. I wrote the first version and about half of all commits since, and turned it into a versioned Python package with 4,000+ automated tests. Its state-machine design is now the base for TJM's bots on five other pharmacy systems.</div>
+            <div><span class="label">Results:</span> With the team, cut the median time per prescription by 20% in three months, and led a cleanup that cut the monthly OCR bill by about 80%. New versions are tested and merged into client repos within a day.</div>
             <div class="tags">
               <span class="tag">Python</span>
               <span class="tag">AI</span>
@@ -103,7 +104,7 @@
           <div class="typewriter-target"><button class="project-name" aria-expanded="false">aegis/</button></div>
           <div class="project-detail">
             <div><span class="label">Problem:</span> Unattended bots get stuck when something unexpected happens, and nobody is watching the screen.</div>
-            <div><span class="label">Built:</span> Aegis, a self-healing agent. When something goes wrong, the bot fixes it and gets back to work on its own.</div>
+            <div><span class="label">Built:</span> Aegis, a self-healing agent. It watches each bot in the background and uses a computer-use AI model to clear unexpected screens and get the bot working again.</div>
             <div class="tags">
               <span class="tag">Python</span>
               <span class="tag">AI Agents</span>
@@ -117,7 +118,7 @@
           <div class="typewriter-target"><button class="project-name" aria-expanded="false">seen/</button></div>
           <div class="project-detail">
             <div><span class="label">Problem:</span> People who need to vent rarely have someone who will simply listen, anonymously and without judgment.</div>
-            <div><span class="label">Built:</span> Seen - س, a mobile app for anonymous voice calls between venters and listeners. Listeners are trained to listen, engage, and support the person venting; it's peer support, not a therapy platform. I built the calling system: anonymous audio-only calls with session handling, token generation, channel lifecycle, JWT auth, and Django REST + WebSocket APIs.</div>
+            <div><span class="label">Built:</span> Seen - س, a mobile app for anonymous voice calls between venters and listeners. Listeners are trained to listen, engage, and support the person venting; it's peer support, not a therapy platform. I built the calling backend: sign-up and one-time codes, listener management, the WebSocket call flow, and Agora voice tokens.</div>
             <div><span class="label">Try it:</span> <a href="https://weseen.framer.website/" target="_blank" rel="noopener">website</a> · <a href="https://apps.apple.com/app/id6752343513" target="_blank" rel="noopener">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.werseen.app" target="_blank" rel="noopener">Google Play</a></div>
             <div class="tags">
               <span class="tag">Mobile</span>
@@ -131,16 +132,47 @@
 
         <!-- Project 4 -->
         <div class="project-entry">
+          <div class="typewriter-target"><button class="project-name" aria-expanded="false">eyedias/</button></div>
+          <div class="project-detail">
+            <div><span class="label">Problem:</span> Brands need fresh ideas, and creators need a fair way to compete for them.</div>
+            <div><span class="label">Built:</span> Most of Eyedias, a creative competition platform, front end and back end: login, briefs and entry forms, shortlists and prizes, the leaderboard, and the blog. It now has 1,200+ creators.</div>
+            <div><span class="label">Try it:</span> <a href="https://www.eyedias.co/" target="_blank" rel="noopener">website</a></div>
+            <div class="tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Full Stack</span>
+              <span class="tag">Auth</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-entry">
           <div class="typewriter-target"><button class="project-name" aria-expanded="false">nex-email-platform/</button></div>
           <div class="project-detail">
             <div><span class="label">Problem:</span> Needed a full email client with multi-provider support, i18n, and async delivery inside a microservices platform.</div>
-            <div><span class="label">Built:</span> Complete email client (IMAP/SMTP, Gmail, Infomaniak), multilingual support (4 languages), async Celery processing, OAuth2 + AES/RSA encryption, and helped migrate monolith to Kafka-based microservices.</div>
+            <div><span class="label">Built:</span> Complete email client (IMAP/SMTP, Gmail, Infomaniak) with Google OAuth2, AES/RSA encrypted tokens, and background sync with Celery, in four languages. Also helped split the Django monolith into Kafka-based microservices.</div>
             <div class="tags">
               <span class="tag">Django</span>
               <span class="tag">Celery</span>
               <span class="tag">Kafka</span>
               <span class="tag">Kubernetes</span>
               <span class="tag">OAuth2</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-entry">
+          <div class="typewriter-target"><button class="project-name" aria-expanded="false">qarar/</button></div>
+          <div class="project-detail">
+            <div><span class="label">Problem:</span> Hiring teams lose time booking interviews and moving candidates between stages by hand.</div>
+            <div><span class="label">Built:</span> Freelance work on Qarar, a hiring platform: interview booking with Google Calendar and Meet, and the hiring workflow builder.</div>
+            <div><span class="label">Try it:</span> <a href="https://qarar.cloud/en" target="_blank" rel="noopener">website</a></div>
+            <div class="tags">
+              <span class="tag">Django</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Google Calendar API</span>
             </div>
           </div>
         </div>
@@ -162,42 +194,42 @@
           <span class="typewriter-target"><span class="git-hash">e4a1b09</span>  <span class="git-date">Apr 2026</span>  <span class="git-ref">(HEAD → main)</span>  <span class="git-msg">Promoted to Engineering Manager @ TJM Labs</span></span>
         </div>
         <div class="commit-detail" data-commit="1">
-          Promoted from Lead SWE. Leading Retail Bot development (100+ pharmacies), hiring engineers for my teams and others', and working remotely with teams across time zones.
+          Leading the Retail Bot and a team of 10, including 2 leads. In the second half of 2026: reviewed 24 take-home tests, interviewed 11 people, hired 4, and coached one engineer to a promotion to Lead. Made a ticket and test evidence a condition for merging, wrote the review standards and release runbook, and rolled out a shared Claude Code plugin to the team's repos.
         </div>
 
         <div class="git-log-entry" data-commit="2" role="button" tabindex="0" aria-expanded="false">
-          <span class="typewriter-target"><span class="git-hash">a3f9c12</span>  <span class="git-date">Oct 2025</span>  <span class="git-msg">Promoted to Lead Software Engineer @ TJM Labs</span></span>
+          <span class="typewriter-target"><span class="git-hash">a3f9c12</span>  <span class="git-date">Nov 2025</span>  <span class="git-msg">Promoted to Lead Software Engineer @ TJM Labs</span></span>
         </div>
         <div class="commit-detail" data-commit="2">
-          Led 4 engineers across 10+ client projects. Shipped the initial version of TJM Typer for Pioneer PMS, later rebranded as the Retail Bot.
+          Led 4 engineers across 10+ client projects. Shipped the first version of TJM Typer for Pioneer PMS in January 2026, later rebranded as the Retail Bot.
         </div>
 
         <div class="git-log-entry" data-commit="3" role="button" tabindex="0" aria-expanded="false">
-          <span class="typewriter-target"><span class="git-hash">7b2e841</span>  <span class="git-date">Jul 2025</span>  <span class="git-msg">Software Engineer @ TJM Labs — AI pharmacy automations (300+ scripts/day)</span></span>
+          <span class="typewriter-target"><span class="git-hash">7b2e841</span>  <span class="git-date">Jul 2025</span>  <span class="git-msg">Software Engineer @ TJM Labs — AI pharmacy automations</span></span>
         </div>
         <div class="commit-detail" data-commit="3">
-          Built AI-powered Python bots automating e-script processing for several US pharmacies at 90% success rate.
+          Joined as employee number 12. Built Python bots that automate prescription entry for several US pharmacies, releasing the first in September 2025. Designed the state-machine architecture and starter template that bots for five other pharmacy systems were later built on.
         </div>
 
         <div class="git-log-entry" data-commit="4" role="button" tabindex="0" aria-expanded="false">
           <span class="typewriter-target"><span class="git-hash">3d1f092</span>  <span class="git-date">May 2025</span>  <span class="git-msg">Software Engineer (contract) @ farapi — Seen - س, anonymous voice calling</span></span>
         </div>
         <div class="commit-detail" data-commit="4">
-          Architected anonymous audio-only calling for Seen - س, an app that connects people who need to vent with trained listeners. Agora SDK, Django, and WebSockets; full session/token/auth pipeline.
+          Built the calling backend for Seen - س, an app that connects people who need to vent with trained listeners (Agora SDK, Django, WebSockets). Also added patient records for the iPad app of Tiba, a medical center, moved its files to Amazon S3, and set up its first automated tests and CI.
         </div>
 
         <div class="git-log-entry" data-commit="5" role="button" tabindex="0" aria-expanded="false">
-          <span class="typewriter-target"><span class="git-hash">1c8a3f7</span>  <span class="git-date">Jul 2024</span>  <span class="git-msg">Back End Engineer @ Nex Ventures — email platform &amp; microservices</span></span>
+          <span class="typewriter-target"><span class="git-hash">1c8a3f7</span>  <span class="git-date">Jul 2024</span>  <span class="git-msg">Backend Engineer @ NexVentures — email platform &amp; microservices</span></span>
         </div>
         <div class="commit-detail" data-commit="5">
-          Built full email client, multilingual support (4 langs), helped migrate monolith to Kafka microservices, and R&D'd an AI assistant. Kubernetes, OAuth2, Celery.
+          Worked on Propyz, a real estate platform in four languages. Built a full email client, PDF meeting reports, and reminders. Helped split a Django monolith into Kafka microservices on Kubernetes, cut the build-and-test loop from about 45 minutes to about 2 with Tilt, and prototyped an AI assistant.
         </div>
 
         <div class="git-log-entry" data-commit="6" role="button" tabindex="0" aria-expanded="false">
           <span class="typewriter-target"><span class="git-hash">9e2b105</span>  <span class="git-date">Sep 2023</span>  <span class="git-msg">Junior Software Engineer @ farapi — first role</span></span>
         </div>
         <div class="commit-detail" data-commit="6">
-          Shipped multiple products under mentorship: an in-house receptionist app for a medical center, Eyedias, MENA's first co-creation crowdsourcing platform (<a href="https://www.eyedias.co/" target="_blank" rel="noopener">website</a>), and Aklne - أكلني, a random-recipe app for deciding what to cook (<a href="https://aklne.com/" target="_blank" rel="noopener">website</a> · <a href="https://apps.apple.com/app/id6612032423" target="_blank" rel="noopener">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.aklne.app" target="_blank" rel="noopener">Google Play</a>). Django, React, Next.js.
+          Built most of Eyedias, a creative competition platform (<a href="https://www.eyedias.co/" target="_blank" rel="noopener">website</a>), most of the backend of Aklne - أكلني, a recipe app in Arabic and English (<a href="https://apps.apple.com/app/id6612032423" target="_blank" rel="noopener">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.aklne.app" target="_blank" rel="noopener">Google Play</a>), and the reception app for Tiba, a medical center that has served 3,000+ patients. Django, React, Next.js.
         </div>
 
       </div>
@@ -231,7 +263,7 @@
               </tr>
               <tr>
                 <td>002</td>
-                <td>retail-bot · 100+ pharmacies</td>
+                <td>retail-bot · over 200 bots</td>
                 <td class="status-running">running</td>
                 <td>high</td>
               </tr>

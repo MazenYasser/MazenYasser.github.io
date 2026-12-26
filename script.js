@@ -360,9 +360,9 @@
     ['cat contact.txt', 'Open to part-time work and interesting projects.\n\ngithub   → github.com/MazenYasser\nlinkedin → linkedin.com/in/mazen-yasser225\nemail    → mazenyasserx47@gmail.com'],
     ['cat contact',     'Open to part-time work and interesting projects.\n\ngithub   → github.com/MazenYasser\nlinkedin → linkedin.com/in/mazen-yasser225\nemail    → mazenyasserx47@gmail.com'],
     ['npx mazenx47',    'It\'s real! Run "npx mazenx47" in your own terminal and my card prints right there.'],
-    ['git log',         'e4a1b09  Apr 2026  (HEAD → main)  Engineering Manager @ TJM Labs\na3f9c12  Oct 2025  Promoted to Lead SWE @ TJM Labs\n7b2e841  Jul 2025  Software Engineer @ TJM Labs\n3d1f092  May 2025  Software Engineer (contract) @ farapi\n1c8a3f7  Jul 2024  Back End Engineer @ Nex Ventures\n9e2b105  Sep 2023  Junior Software Engineer @ farapi'],
-    ['ls projects',     'retail-bot/  aegis/  seen/  nex-email-platform/'],
-    ['ps aux',          'PID  PROCESS                       STATUS   CPU\n001  engineering-management        running  high\n002  retail-bot · 100+ pharmacies  running  high\n003  engineering-hiring            active   medium\n004  python · django · celery      stable   medium\n005  kafka · kubernetes · docker   bg       low\n006  websockets · agora · apis     active   medium\n007  currently-reading-your-msg    running  100%'],
+    ['git log',         'e4a1b09  Apr 2026  (HEAD → main)  Engineering Manager @ TJM Labs\na3f9c12  Nov 2025  Promoted to Lead SWE @ TJM Labs\n7b2e841  Jul 2025  Software Engineer @ TJM Labs\n3d1f092  May 2025  Software Engineer (contract) @ farapi\n1c8a3f7  Jul 2024  Backend Engineer @ NexVentures\n9e2b105  Sep 2023  Junior Software Engineer @ farapi'],
+    ['ls projects',     'retail-bot/  aegis/  seen/  eyedias/  nex-email-platform/  qarar/'],
+    ['ps aux',          'PID  PROCESS                       STATUS   CPU\n001  engineering-management        running  high\n002  retail-bot · over 200 bots    running  high\n003  engineering-hiring            active   medium\n004  python · django · celery      stable   medium\n005  kafka · kubernetes · docker   bg       low\n006  websockets · agora · apis     active   medium\n007  currently-reading-your-msg    running  100%'],
     ['rm -rf /',        'I admire the audacity, but no.'],
     ['rm -rf',          'I admire the audacity, but no.'],
 
