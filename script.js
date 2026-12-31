@@ -502,6 +502,14 @@
     });
   }
 
+  // ── Analytics ────────────────────────────────────────
+  // Umami measures a visit from its first event to its last, so a
+  // one-page visit needs a closing event to have a duration at all.
+  // ponytail: time spent in another tab counts if the visitor comes back
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') window.umami?.track('leave');
+  });
+
   // ── Initialize ───────────────────────────────────────
   initToggles();
 
