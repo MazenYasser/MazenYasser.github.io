@@ -84,6 +84,10 @@ The intro plays on its own; space, Enter, or a click skips ahead to the end of t
 
 `og:url` and `og:image` in `index.html` are absolute URLs for https://mazenyasser.github.io/. Update both if the site moves to a custom domain, and recapture `og-image.png` when the bio changes.
 
+## Analytics
+
+[Umami Cloud](https://cloud.umami.is) counts visitors, countries, and visit length without cookies. Only `mazenyasser.github.io` is counted; update `data-domains` in `index.html` if the site moves. `script.js` sends a `leave` event when the page is hidden, which is what gives one-page visits a duration (and makes Umami's bounce rate meaningless).
+
 ## Easter Eggs
 
 After the boot sequence completes, visitors can type commands into the terminal prompt. Try:
